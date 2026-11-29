@@ -1,0 +1,109 @@
+seed,region,kind,group,imp
+0,whole crop,group,wind,0.010941501407039115
+0,upstream Kuroshio,group,wind,0.05788537029321996
+0,Extension,group,wind,0.06778524143142219
+0,whole crop,group,temp,0.046985109794301295
+0,upstream Kuroshio,group,temp,0.15688157541648243
+0,Extension,group,temp,0.16879466300481707
+0,whole crop,lag,wind lag 1,0.010097817798990702
+0,upstream Kuroshio,lag,wind lag 1,0.05254944582132146
+0,Extension,lag,wind lag 1,0.04365583494936698
+0,whole crop,lag,temp lag 1,0.06379934505158504
+0,upstream Kuroshio,lag,temp lag 1,0.16260917176459935
+0,Extension,lag,temp lag 1,0.17482823009213355
+0,whole crop,lag,wind lag 2,0.006676951200310738
+0,upstream Kuroshio,lag,wind lag 2,0.027809151190983105
+0,Extension,lag,wind lag 2,0.03580889159020231
+0,whole crop,lag,temp lag 2,0.01420922859773571
+0,upstream Kuroshio,lag,temp lag 2,0.023890384583246865
+0,Extension,lag,temp lag 2,0.04891089279251428
+0,whole crop,lag,wind lag 3,0.0032968664747309953
+0,upstream Kuroshio,lag,wind lag 3,0.01677571491227442
+0,Extension,lag,wind lag 3,0.022104172331261284
+0,whole crop,lag,temp lag 3,0.003918637362778338
+0,upstream Kuroshio,lag,temp lag 3,0.013190561284555091
+0,Extension,lag,temp lag 3,0.01455748180689292
+0,whole crop,lag,wind lag 4,0.0022554798957520553
+0,upstream Kuroshio,lag,wind lag 4,0.010683752664014013
+0,Extension,lag,wind lag 4,0.018687104726358855
+0,whole crop,lag,temp lag 4,0.0029343173609169934
+0,upstream Kuroshio,lag,temp lag 4,0.006510502494385772
+0,Extension,lag,temp lag 4,0.006241139015997422
+0,whole crop,lag,wind lag 5,0.00305221754398294
+0,upstream Kuroshio,lag,wind lag 5,0.013062951259372515
+0,Extension,lag,wind lag 5,0.017452168760802255
+0,whole crop,lag,temp lag 5,0.004007248143917308
+0,upstream Kuroshio,lag,temp lag 5,0.017183170414511575
+0,Extension,lag,temp lag 5,0.02239869200480736
+1,whole crop,group,wind,0.02138421218396705
+1,upstream Kuroshio,group,wind,0.05925304976651772
+1,Extension,group,wind,0.06630829782627475
+1,whole crop,group,temp,0.055362291122266295
+1,upstream Kuroshio,group,temp,0.09918115207012324
+1,Extension,group,temp,0.20657141458398073
+1,whole crop,lag,wind lag 1,0.012076804879879686
+1,upstream Kuroshio,lag,wind lag 1,0.05230273879494657
+1,Extension,lag,wind lag 1,0.048783219628163864
+1,whole crop,lag,temp lag 1,0.06790020922074338
+1,upstream Kuroshio,lag,temp lag 1,0.09393744782419315
+1,Extension,lag,temp lag 1,0.1916278320750812
+1,whole crop,lag,wind lag 2,0.007349492764504859
+1,upstream Kuroshio,lag,wind lag 2,0.02074548977791639
+1,Extension,lag,wind lag 2,0.03192027361071604
+1,whole crop,lag,temp lag 2,0.019151306991025494
+1,upstream Kuroshio,lag,temp lag 2,0.017350072003308827
+1,Extension,lag,temp lag 2,0.05082681257710758
+1,whole crop,lag,wind lag 3,0.00435095510010016
+1,upstream Kuroshio,lag,wind lag 3,0.012611713091247562
+1,Extension,lag,wind lag 3,0.02314932647464388
+1,whole crop,lag,temp lag 3,0.0035253904165406125
+1,upstream Kuroshio,lag,temp lag 3,0.00392121013507803
+1,Extension,lag,temp lag 3,0.014350400519793563
+1,whole crop,lag,wind lag 4,0.004176080169587288
+1,upstream Kuroshio,lag,wind lag 4,0.009806517514351668
+1,Extension,lag,wind lag 4,0.020059438037758715
+1,whole crop,lag,temp lag 4,0.0029118987977130406
+1,upstream Kuroshio,lag,temp lag 4,0.004695734470374714
+1,Extension,lag,temp lag 4,0.007100061959408685
+1,whole crop,lag,wind lag 5,0.0033984248475214117
+1,upstream Kuroshio,lag,wind lag 5,0.007540597523901431
+1,Extension,lag,wind lag 5,0.015584192396245958
+1,whole crop,lag,temp lag 5,0.007860583538724543
+1,upstream Kuroshio,lag,temp lag 5,0.009559049227167419
+1,Extension,lag,temp lag 5,0.026734000639729177
+2,whole crop,group,wind,0.02349298289067414
+2,upstream Kuroshio,group,wind,0.05112701256105213
+2,Extension,group,wind,0.05598159249653101
+2,whole crop,group,temp,0.054509765468452376
+2,upstream Kuroshio,group,temp,0.11206896979627663
+2,Extension,group,temp,0.1987906805772528
+2,whole crop,lag,wind lag 1,0.011209568730463576
+2,upstream Kuroshio,lag,wind lag 1,0.050318695445256495
+2,Extension,lag,wind lag 1,0.04474796416769903
+2,whole crop,lag,temp lag 1,0.06533620320771964
+2,upstream Kuroshio,lag,temp lag 1,0.13644721303756682
+2,Extension,lag,temp lag 1,0.21684150980206943
+2,whole crop,lag,wind lag 2,0.010526103203750865
+2,upstream Kuroshio,lag,wind lag 2,0.02366248963464922
+2,Extension,lag,wind lag 2,0.03733431640718268
+2,whole crop,lag,temp lag 2,0.014734839285477525
+2,upstream Kuroshio,lag,temp lag 2,0.033811878975082664
+2,Extension,lag,temp lag 2,0.04073399081643466
+2,whole crop,lag,wind lag 3,0.005190281724930267
+2,upstream Kuroshio,lag,wind lag 3,0.01296056500164527
+2,Extension,lag,wind lag 3,0.01861346372192205
+2,whole crop,lag,temp lag 3,0.0032918861808153787
+2,upstream Kuroshio,lag,temp lag 3,0.005362876807259218
+2,Extension,lag,temp lag 3,0.011114741282598664
+2,whole crop,lag,wind lag 4,0.005847606402186892
+2,upstream Kuroshio,lag,wind lag 4,0.012182716378481175
+2,Extension,lag,wind lag 4,0.017617689708019173
+2,whole crop,lag,temp lag 4,0.0031329186300694013
+2,upstream Kuroshio,lag,temp lag 4,0.008871108054942437
+2,Extension,lag,temp lag 4,0.008172605556264896
+2,whole crop,lag,wind lag 5,0.0032631071955340654
+2,upstream Kuroshio,lag,wind lag 5,0.009713236736757542
+2,Extension,lag,wind lag 5,0.018945095167445015
+2,whole crop,lag,temp lag 5,0.012691612695747005
+2,upstream Kuroshio,lag,temp lag 5,0.01437829184427807
+2,Extension,lag,temp lag 5,0.023472388408516287
