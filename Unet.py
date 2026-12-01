@@ -2,28 +2,43 @@ import numpy as np, torch, torch.nn as nn
 from torch.utils.data import TensorDataset, DataLoader
 import math
 
-# encoder block
+# encoder block extracts features from input
 def block(i, o, p=0.1):
+    # 2 convolutional layers
+    # GroupNorm normalizes the activations
+    # GELU provides non-linearity similar to ReLU only smooth at bend
     return nn.Sequential(
         nn.Conv2d(i, o, 3, padding=1), nn.GroupNorm(4, o), nn.GELU(),
         nn.Conv2d(o, o, 3, padding=1), nn.GroupNorm(4, o), nn.GELU(),
-        nn.Dropout2d(p))
+        nn.Dropout2d(p))    # randomly zeroes feature channels to prevent overfitting
 
 # UNet architecture
+# very small UNet for use with small amount of samples
 class UNet(nn.Module):
     def __init__(self, in_ch, out_ch=2, f=16):
         super().__init__()
+        # encoder
         self.e1, self.e2, self.e3 = block(in_ch, f), block(f, 2*f), block(2*f, 4*f)
+        # bottleneck
         self.bott = block(4*f, 8*f)
         self.pool = nn.MaxPool2d(2)
+        # decoder
         self.u3 = nn.ConvTranspose2d(8*f, 4*f, 2, stride=2); self.d3 = block(8*f, 4*f)
         self.u2 = nn.ConvTranspose2d(4*f, 2*f, 2, stride=2); self.d2 = block(4*f, 2*f)
         self.u1 = nn.ConvTranspose2d(2*f, f, 2, stride=2);   self.d1 = block(2*f, f)
         self.out = nn.Conv2d(f, out_ch, 1)
 
     def forward(self, x):
-        e1 = self.e1(x); e2 = self.e2(self.pool(e1)); e3 = self.e3(self.pool(e2))
+        # encoder
+        # each level halves resolution with maxpool
+        # size decreases and features increase
+        e1 = self.e1(x) 
+        e2 = self.e2(self.pool(e1)) 
+        e3 = self.e3(self.pool(e2))
+        # bottleneck reduces input to be very small with main features
         b = self.bott(self.pool(e3))
+        # decoder
+        # reconstructs input size through upsampling
         d3 = self.d3(torch.cat([self.u3(b), e3], 1))
         d2 = self.d2(torch.cat([self.u2(d3), e2], 1))
         d1 = self.d1(torch.cat([self.u1(d2), e1], 1))
