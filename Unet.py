@@ -2,6 +2,7 @@ import numpy as np, torch, torch.nn as nn
 from torch.utils.data import TensorDataset, DataLoader
 import math
 
+# encoder block
 def block(i, o, p=0.1):
     return nn.Sequential(
         nn.Conv2d(i, o, 3, padding=1), nn.GroupNorm(4, o), nn.GELU(),
